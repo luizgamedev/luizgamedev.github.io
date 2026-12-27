@@ -426,3 +426,99 @@ html[data-theme="dark"] body {
     transform: none;
   }
 }
+
+// ---------------- Playable games embedded in posts ----------------
+.post-content .game {
+  margin: 2em 0;
+
+  .game-screen {
+    position: relative;
+    border: 1px solid var(--border);
+  }
+
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #000;
+    image-rendering: pixelated;
+    outline: none;
+  }
+
+  canvas:focus-visible {
+    outline: 2px solid var(--links);
+    outline-offset: 2px;
+  }
+
+  // While playing, a drag moves the paddle instead of scrolling the page.
+  &.is-playing canvas {
+    touch-action: none;
+  }
+
+  .game-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2em;
+    background: rgba(0, 0, 0, 0.7);
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .game-title {
+    margin: 0;
+    color: #fff;
+    font-family: "Press Start 2P", ui-monospace, monospace;
+    font-size: clamp(14px, 4vw, 24px);
+    text-align: center;
+  }
+
+  button {
+    padding: 0.6em 1em;
+    border: 1px solid var(--links);
+    border-radius: 0;
+    background: #000;
+    color: var(--links);
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      background: var(--links);
+      color: #000;
+    }
+  }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6em 1em;
+    margin-top: 0.8em;
+    color: var(--text-secondary);
+    font-size: 0.85em;
+    text-align: left;
+  }
+
+  .game-mute {
+    padding: 0.3em 0.7em;
+    font-size: 0.8rem;
+  }
+
+  // Read out by screen readers after each point.
+  .game-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}

@@ -1,0 +1,17 @@
+<figure class="game" data-paddle-duel>
+  <div class="game-screen">
+    <canvas width="320" height="200" tabindex="0" role="img" aria-label="Paddle Duel, a two-paddle ball game. Move with W and S or the arrow keys, pause with Escape."></canvas>
+    <div class="game-overlay" hidden>
+      <p class="game-title">Paddle Duel</p>
+      <button type="button" class="game-start">Start</button>
+    </div>
+  </div>
+  <figcaption>
+    <span>W / S or arrow keys, or drag on the screen. Esc pauses. First to 7 wins.</span>
+    <button type="button" class="game-mute" hidden>Sound: on</button>
+  </figcaption>
+  <p class="game-status" role="status"></p>
+  <noscript><p>The game needs JavaScript to run.</p></noscript>
+</figure>
+<script src="{{ "/assets/games/paddle-duel/logic.js" | relative_url }}" defer></script>
+<script src="{{ "/assets/games/paddle-duel/game.js" | relative_url }}" defer></script>

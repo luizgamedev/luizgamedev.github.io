@@ -70,6 +70,9 @@ Luiz brainstorms posts in chat with Claude, then publishes them when ready.
   is part of the URL (`/:categories/:title/`), so use one per post (old posts
   use `Personal`) and never change it after publishing.
 - Post images go in `assets/images/posts/<slug>/`, resized for the web.
+- Playable games in posts: code in `assets/games/<slug>/`, markup in an include
+  (`_includes/paddle_duel.html`), docs and tests in `tools/<slug>/`. After changing
+  Paddle Duel's rules run `node tools/paddle-duel/test.js`.
 
 ## Photo albums
 
