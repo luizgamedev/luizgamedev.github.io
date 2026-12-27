@@ -69,6 +69,9 @@ Luiz brainstorms posts in chat with Claude, then publishes them when ready.
 - Front matter: `title`, `date`, `categories`, `tags`, `excerpt`. The category
   is part of the URL (`/:categories/:title/`), so use one per post (old posts
   use `Personal`) and never change it after publishing.
+- The 8 posts from 2015-2017 are archived in `_archive/`, which Jekyll ignores, so
+  their old URLs return 404 (Luiz's choice, 2026-12-27). To bring one back, move it
+  to `_posts/`; its URL stays the same.
 - Post images go in `assets/images/posts/<slug>/`, resized for the web.
 - Playable games in posts: code in `assets/games/<slug>/`, markup in an include
   (`_includes/paddle_duel.html`), docs and tests in `tools/<slug>/`. After changing
@@ -100,5 +103,5 @@ Luiz brainstorms posts in chat with Claude, then publishes them when ready.
   that day; if Luiz keeps the domain, forward it to https://luiz-santos.com.
 - The "2019-08 London" album links to the Berlin Flickr album and uses its cover by mistake.
 - Barcelona header image has "kaze.io" burned into it.
-- Posts still link to Luiz's old GitHub projects (github.com/kazenotenshi/...)
+- Archived posts still link to Luiz's old GitHub projects (github.com/kazenotenshi/...)
   inside the text. Those were left in when the profile links were removed.
