@@ -44,6 +44,8 @@ that way:
 - No other third-party requests on page load: no ads, other analytics, tag managers,
   Google Fonts, CDNs, iframes or embed scripts. Host fonts, images and scripts in the
   repo. Videos and Flickr albums are plain links (`.video-link`, `.album-link`).
+- The Buy Me a Coffee button (`_includes/coffee_button.html`, on posts and the about
+  page) is a plain styled link, not their embed script, for the same reason.
 - AI blocking: `robots.txt` disallows AI crawlers (search engines are allowed),
   `_includes/head.html` adds `noai, noimageai` and `tdm-reservation` meta tags.
   Moonwalk loads jekyll-llms-output and jekyll-markdown-output itself; they stay

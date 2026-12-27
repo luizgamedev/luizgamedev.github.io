@@ -254,6 +254,35 @@ html[data-theme="dark"] body {
   margin-top: 0;
 }
 
+// ---------------- Buy Me a Coffee ----------------
+.coffee {
+  margin: 2.5em 0;
+}
+
+.page-content a.coffee-button {
+  display: inline-block;
+  padding: 0.6em 1.2em;
+  border: 1px solid #000;
+  border-radius: 8px;
+  background: #bd5fff;
+  // Beats the theme's long :not() selector that draws a gold underline on hover.
+  background-image: none !important;
+  color: #fff;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+
+  &:hover {
+    opacity: 0.85;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--links);
+    outline-offset: 2px;
+  }
+}
+
 // ---------------- Photo albums ----------------
 .album-text {
   margin-bottom: 1.5em;

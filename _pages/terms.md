@@ -14,6 +14,7 @@ This site counts visits without cookies or profiles, and it doesn't follow you t
 - **Opting out.** If your browser sends a Do Not Track or Global Privacy Control signal, nothing is sent to PostHog.
 - **No cookies.** The site doesn't set any, and the statistics store nothing in your browser.
 - **Nothing loads from other sites.** Fonts, images and scripts are served from this site. The only outside connection is the one that sends the statistics above. Videos and photo albums are plain links, so YouTube or Flickr only see you if you click through.
+- **Buy Me a Coffee.** The "Help the blog" button is a plain link too. Buy Me a Coffee only sees you if you click it, and then its own privacy policy applies.
 - **Hosting.** The site is hosted on GitHub Pages. Like any web server, GitHub records basic request data such as IP addresses for security and operations. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **Email.** If you write to me, I'll only use your message to reply. I won't share your address with anyone.
 
