@@ -1,16 +1,19 @@
 ---
 permalink: /terms/
 title: "Privacy and Terms"
-last_modified_at: 2026-11-15
+last_modified_at: 2026-12-27
 ---
 
 ## Privacy
 
-This site doesn't track you.
+This site counts visits without cookies or profiles, and it doesn't follow you to other sites.
 
-- **No ads, analytics or tracking.** There are no ad networks, no Google Analytics, no tracking pixels and no third-party scripts.
-- **No cookies.** The site doesn't set any.
-- **Nothing loads from other sites.** Fonts and images are served from this site. Videos and photo albums are plain links, so YouTube or Flickr only see you if you click through.
+- **No ads.** There are no ad networks, no Google Analytics and no scripts loaded from other companies.
+- **Anonymous visit statistics.** I use [PostHog](https://posthog.com/privacy), with data stored in the EU, to see which pages are read, which links are clicked and how fast pages load. Your browser sends it the page address, the page you came from, how long you stayed and how far you scrolled, the links you click, page speed, and your browser, system, language, time zone and screen size.
+- **How visits are counted.** PostHog's servers turn details such as your IP address and browser into an anonymous code to count visitors, and the IP address isn't kept with the statistics. There are no visitor profiles and no session recordings.
+- **Opting out.** If your browser sends a Do Not Track or Global Privacy Control signal, nothing is sent to PostHog.
+- **No cookies.** The site doesn't set any, and the statistics store nothing in your browser.
+- **Nothing loads from other sites.** Fonts, images and scripts are served from this site. The only outside connection is the one that sends the statistics above. Videos and photo albums are plain links, so YouTube or Flickr only see you if you click through.
 - **Hosting.** The site is hosted on GitHub Pages. Like any web server, GitHub records basic request data such as IP addresses for security and operations. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **Email.** If you write to me, I'll only use your message to reply. I won't share your address with anyone.
 

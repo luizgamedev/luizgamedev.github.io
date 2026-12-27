@@ -31,12 +31,18 @@ There is no Gemfile.lock yet; the first `bundle install` creates it. Commit it.
 - Permalinks match the old Minimal Mistakes site (`/:categories/:title/`,
   `/photograph/<file name>/`) so old links keep working. Don't change them.
 
-## Privacy: no tracking, no ads, no AI
+## Privacy: no ads, no AI, cookieless analytics only
 
-Luiz wants the site free of Google, ads, tracking and AI scraping. Keep it that way:
+Luiz wants the site free of Google, ads, invasive tracking and AI scraping. Keep it
+that way:
 
-- No third-party requests on page load: no ads, analytics, tag managers, Google
-  Fonts, CDNs, iframes or embed scripts. Host fonts, images and scripts in the
+- The one exception, approved by Luiz on 2026-12-27, is cookieless PostHog (EU):
+  page views, link clicks and web vitals, with no cookies, browser storage,
+  profiles or recordings, and nothing sent for Do Not Track / GPC visitors. Script
+  is self-hosted (`assets/js/analytics.js`, built from `tools/analytics/`, see its
+  README), key in `_config.yml` under `analytics:`, production builds only.
+- No other third-party requests on page load: no ads, other analytics, tag managers,
+  Google Fonts, CDNs, iframes or embed scripts. Host fonts, images and scripts in the
   repo. Videos and Flickr albums are plain links (`.video-link`, `.album-link`).
 - AI blocking: `robots.txt` disallows AI crawlers (search engines are allowed),
   `_includes/head.html` adds `noai, noimageai` and `tdm-reservation` meta tags.
@@ -45,7 +51,8 @@ Luiz wants the site free of Google, ads, tracking and AI scraping. Keep it that 
 - `/terms/` is the privacy page and describes all of this; update it if
   anything changes.
 - Check after changes: build with `JEKYLL_ENV=production` and grep `_site` for
-  external `src=` / `<link href=` hosts; only luiz-santos.com should appear.
+  external `src=` / `<link href=` hosts; only luiz-santos.com should appear (the
+  PostHog host appears only in the analytics script's `data-host`).
 
 ## Writing posts
 
@@ -85,12 +92,9 @@ Luiz brainstorms posts in chat with Claude, then publishes them when ready.
 
 ## Open items
 
-- DNS: Pages is set to GitHub Actions with custom domain luiz-santos.com, and
-  the first deploy worked. luiz-santos.com DNS is at Fastmail (keep the MX
-  records for email) and still points at Fastmail's web hosting: it needs the
-  GitHub Pages A records and `www` CNAME luizgamedev.github.io, then "Enforce
-  HTTPS". kaze.io (GoDaddy) still points at GitHub; set it to forward to
-  https://luiz-santos.com.
+- kaze.io: luiz-santos.com is live on GitHub Pages with HTTPS enforced (cert
+  approved 2026-11-16, renews automatically). kaze.io stopped resolving in DNS
+  that day; if Luiz keeps the domain, forward it to https://luiz-santos.com.
 - The "2019-08 London" album links to the Berlin Flickr album and uses its cover by mistake.
 - Barcelona header image has "kaze.io" burned into it.
 - Posts still link to Luiz's old GitHub projects (github.com/kazenotenshi/...)

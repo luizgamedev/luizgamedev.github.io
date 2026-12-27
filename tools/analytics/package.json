@@ -1,0 +1,11 @@
+{
+  "name": "site-analytics",
+  "private": true,
+  "scripts": {
+    "build": "esbuild analytics.src.js --bundle --minify --format=iife --target=es2020 --legal-comments=eof --outfile=../../assets/js/analytics.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "posthog-js": "1.467.13"
+  }
+}

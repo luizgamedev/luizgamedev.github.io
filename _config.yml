@@ -53,6 +53,13 @@ pixel_header:
 # Moonwalk turns on Soopr share buttons and a credit by default. Leave this off.
 soopr: false
 
+# Cookieless PostHog analytics. Off until posthog_key is set, and only loaded in
+# production builds. The project key (phc_...) is public by design. Never put a
+# personal API key (phx_...) here.
+analytics:
+  posthog_key: "phc_u4HQCHfJuCdtmDqMgk6N5oRVcevKKnZwGeXREnJRz2Si"
+  posthog_host: "https://eu.i.posthog.com"
+
 # Content. These permalinks match the old site, so existing links keep working.
 permalink: /:categories/:title/
 excerpt_separator: "\n\n"
